@@ -1,5 +1,5 @@
 ## Hi, I am Andion Skybrain
-Python Developer | AI Trainer & Code Evaluator | Freelance Software & Web Developer Benin City, Nigeria - working remotely, available full-time
+Python Developer | AI Trainer & Code Evaluator | Freelance Software & Web Developer Lagos, Nigeria - working remotely, available full-time
 
 My biggest strength is system design: understanding how a whole system should behave, then building it to hold up in real use.
 
